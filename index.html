@@ -87,7 +87,7 @@ button{cursor:pointer;touch-action:manipulation}
  };
  let data;
  const loadBox=async()=>{
-   const res=await fetch('./letter.bin',{credentials:'omit',referrerPolicy:'no-referrer'});
+   const res=await fetch('./letter.bin?v=2',{credentials:'omit',referrerPolicy:'no-referrer'});
    if(!res.ok)throw Error();
    const bytes=new Uint8Array(await res.arrayBuffer());
    if(bytes.length<1000)throw Error();
@@ -104,6 +104,17 @@ button{cursor:pointer;touch-action:manipulation}
  get('entry').onsubmit=async e=>{
    e.preventDefault();if(go.disabled)return;
    go.disabled=true;go.textContent='Đang mở thư…';msg.textContent='';
+   // Open the audio context inside the tap, before asynchronous decryption.
+   try{
+     const Audio=window.AudioContext||window.webkitAudioContext;
+     if(Audio){
+       const audio=window.letterAudio??=new Audio();
+       audio.resume().catch(()=>{});
+       const silent=audio.createBufferSource();
+       silent.buffer=audio.createBuffer(1,1,audio.sampleRate);
+       silent.connect(audio.destination);silent.start();
+     }
+   }catch{}
    try{data??=await loadBox()}catch{
      msg.textContent='Chưa tải được thư. Em kiểm tra mạng rồi thử lại nhé.';
      go.disabled=false;go.textContent='Mở thư';return;
