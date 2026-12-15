@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#32190e">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:; form-action 'none'; base-uri 'none'">
+<title>Một lá thư cho em</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E💌%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;color:#512b20;font-family:system-ui,Arial,sans-serif;background:radial-gradient(ellipse at 49% 18%,#ab5b245e,transparent 62%),radial-gradient(ellipse at 20% 90%,#8d441f58,transparent 58%),linear-gradient(130deg,#20110c,#542714 46%,#27100c);padding:82px 20px 48px}
+body:before,body:after{position:fixed;content:"";width:36vmin;height:36vmin;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,#ffa93370,transparent)}
+body:before{top:-15vmin;left:2vw}
+body:after{bottom:-7vmin;right:-12vmin}
+#dust{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+#dust i{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffe2a5;box-shadow:0 0 8px 2px #ffae4b;animation:glow 5s alternate infinite ease-in-out}
+#dust i:nth-child(6n){background:none;box-shadow:none;color:#ffd38e;font:18px Georgia}
+@keyframes glow{from{opacity:.25;transform:translateY(6px)}to{opacity:1;transform:translateY(-12px)}}
+main{background:linear-gradient(155deg,#fff9e9,#ffefd5);padding:62px clamp(24px,7vw,42px) 18px;width:min(100%,415px);position:relative;box-shadow:0 22px 60px #13060070,0 0 0 1px #ffe1ae;border-radius:12px;text-align:center}
+main:before{content:"";position:absolute;inset:9px;border:1px solid #c08b594a;border-radius:6px;pointer-events:none}
+#letter{position:absolute;top:-46px;left:50%;width:130px;transform:translateX(-50%) rotate(-7deg);filter:drop-shadow(0 6px 6px #66301540)}
+h1{font:normal clamp(1.7rem,7.1vw,2.2rem)/1.25 Georgia,'Times New Roman',serif;color:#862e24;letter-spacing:-.025em;margin:0}
+p{font-size:1rem;line-height:1.55;margin:11px 0 23px;color:#704839;text-wrap:balance}
+label{display:block;font-size:.925rem;font-weight:600;text-align:left;margin:0 0 7px}
+input,button{font:inherit}
+input{width:100%;height:49px;border-radius:10px;border:1px solid #b99068b8;padding:0 14px;color:#452517;background:#fffdf6;display:block}
+input:focus-visible,button:focus-visible{outline:3px solid #d58e4a;outline-offset:2px}
+input::placeholder{color:#907762}
+#user{margin-bottom:18px}
+#pass{padding-right:52px}
+.field{position:relative}
+button{cursor:pointer;touch-action:manipulation}
+#toggle{background:none;border:none;position:absolute;top:0;right:0;height:100%;width:49px;display:grid;place-items:center;color:#79503b;border-radius:10px}
+#toggle[aria-pressed=false] path:last-child{display:none}
+#unlock{border:0;border-radius:30px;width:100%;min-height:51px;margin-top:24px;color:#fff5da;background:linear-gradient(#a13e2d,#8b2e21);font-weight:600;box-shadow:0 4px 12px #811e1429}
+#unlock:hover{background:#82271c}
+#unlock:disabled{opacity:.72;cursor:wait}
+#message{font-size:.9rem;margin:10px auto 3px;min-height:1.5em;color:#942b20;line-height:1.5}
+@media(prefers-reduced-motion:reduce){#dust i{animation:none}}
+@media(max-height:650px){body{padding:56px 18px 18px}main{padding-top:49px}#letter{width:110px}p{margin:7px 0 15px}}
+</style>
+</head>
+<body>
+<div id="dust" aria-hidden="true"></div>
+<main>
+<svg id="letter" viewBox="0 0 150 106" aria-hidden="true">
+<defs><linearGradient id="paper" x2=".4" y2="1"><stop stop-color="#fff7d9"/><stop offset="1" stop-color="#efbc77"/></linearGradient><radialGradient id="wax" cx=".38" cy=".32"><stop stop-color="#d3573b"/><stop offset="1" stop-color="#8c241b"/></radialGradient></defs>
+<g stroke="#ca8e51" stroke-width="1.3" stroke-linejoin="round">
+<rect x="7" y="10" width="136" height="86" rx="6" fill="#e7ac69"/>
+<path d="M7 14L74 68 143 14V90Q143 96 137 96H13Q7 96 7 90Z" fill="url(#paper)"/>
+<path d="M9 94L68 46Q75 40 82 46L141 94Q139 96 136 96H15Q11 96 9 94Z" fill="url(#paper)"/>
+<path d="M7 15Q7 10 14 10H137Q143 10 143 15L81 64Q75 68 69 64Z" fill="#fff0c7"/></g>
+<circle cx="75" cy="60" r="18" fill="url(#wax)" stroke="#852b1b"/><circle cx="75" cy="60" r="14" fill="none" stroke="#ec9568"/>
+<path d="M75 68C56 56 72 48 75 57C79 48 94 56 75 68" fill="#ffd899"/>
+</svg>
+<h1>Một lá thư cho em</h1>
+<p>Em nhập tài khoản anh gửi để mở thư nhé.</p>
+<form id="entry" autocomplete="off">
+<label for="user">Tên đăng nhập</label>
+<input id="user" type="text" required maxlength="100" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Tên đăng nhập của em">
+<label for="pass">Mật khẩu</label>
+<div class="field">
+<input id="pass" type="password" required maxlength="256" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Nhập mật khẩu">
+<button type="button" id="toggle" aria-label="Hiện mật khẩu" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/><path d="M3 3 21 21"/></svg></button>
+</div>
+<button type="submit" id="unlock" disabled>Mở thư</button>
+<p id="message" role="status" aria-live="polite"></p>
+<noscript>Em cần bật JavaScript để mở thư.</noscript>
+</form>
+</main>
+<script>
+(()=>{
+ const get=id=>document.getElementById(id);
+ const msg=get('message'),go=get('unlock'),pw=get('pass'),name=get('user'),eye=get('toggle');
+ for(let i=0;i<72;i++){
+   const bit=document.createElement('i');
+   bit.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;animation-delay:-'+Math.random()*7+'s';
+   if(i%6===5)bit.textContent='✦';
+   get('dust').append(bit);
+ }
+ eye.onclick=()=>{
+   const show=pw.type==='password';pw.type=show?'text':'password';
+   eye.setAttribute('aria-pressed',String(show));eye.setAttribute('aria-label',show?'Ẩn mật khẩu':'Hiện mật khẩu');
+ };
+ let data;
+ const loadBox=async()=>{
+   const res=await fetch('./letter.bin',{credentials:'omit',referrerPolicy:'no-referrer'});
+   if(!res.ok)throw Error();
+   const bytes=new Uint8Array(await res.arrayBuffer());
+   if(bytes.length<1000)throw Error();
+   return bytes;
+ };
+ const check=()=>{
+   if(!/^[A-Za-z0-9_-]{24}$/.test(location.hash.slice(1))){
+     msg.textContent='Link chưa đầy đủ. Em mở lại nguyên đường link anh gửi nhé.';go.disabled=true;
+   }else if(!window.crypto?.subtle){
+     msg.textContent='Em thử mở link bằng Safari hoặc Chrome nhé.';go.disabled=true;
+   }else{go.disabled=false;msg.textContent=''}
+ };
+ addEventListener('hashchange',check);check();
+ get('entry').onsubmit=async e=>{
+   e.preventDefault();if(go.disabled)return;
+   go.disabled=true;go.textContent='Đang mở thư…';msg.textContent='';
+   try{data??=await loadBox()}catch{
+     msg.textContent='Chưa tải được thư. Em kiểm tra mạng rồi thử lại nhé.';
+     go.disabled=false;go.textContent='Mở thư';return;
+   }
+   let html;
+   try{
+     const raw=new TextEncoder().encode(JSON.stringify([location.hash.slice(1),name.value.trim().toLowerCase(),pw.value]));
+     const material=await crypto.subtle.importKey('raw',raw,'PBKDF2',false,['deriveKey']);
+     const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:data.slice(0,16),hash:'SHA-256',iterations:750000},material,{name:'AES-GCM',length:256},false,['decrypt']);
+     const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(16,28)},key,data.slice(28));
+     html=new TextDecoder().decode(bytes);
+   }catch{
+     msg.textContent='Tên đăng nhập hoặc mật khẩu chưa đúng. Em thử lại nhé.';
+     go.disabled=false;go.textContent='Mở thư';pw.focus();pw.select();return;
+   }
+   pw.value='';name.value='';
+   document.open();document.write(html);document.close();
+ };
+})();
+</script>
+</body>
+</html>
